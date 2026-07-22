@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Sparks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cart-icon" id="cartButton">
+    🛒 <span id="cartCount">0</span>
+  </div>
+
+  <section class="section">
+    <div class="content">
+      <h1 class="birthstone-text">Little <span class="highlight">Sparks</span></h1>
+      <p>Nơi cất giấu những điều nhỏ bé và kỳ diệu.</p>
+    </div>
+    <div class="scroll-hint">↓ Cuộn xuống để khám phá</div>
+  </section>
+
+  <section class="section">
+    <div class="content">
+      <h2>Mục Đích Của Chúng Tôi</h2>
+      <p class="birthstone-text highlight" style="font-size: 3.5rem;">Mang nụ cười đến từ những chi tiết nhỏ nhất</p>
+      <p style="max-width: 500px; text-align: center; color: #555;">Từ một cây bút gel, cuộn giấy note cho đến chiếc kẹp tóc xinh xắn. Chúng mình muốn đem lại sự dễ thương cho mỗi ngày của bạn.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="content">
+      <h2>Góc Bí Mật</h2>
+      <p style="margin-bottom: 20px; font-size: 0.9rem; color: #888;">Chạm/Click vào ảnh để vén bức màn bí ẩn</p>
+      
+      <div class="product-card" onclick="revealProduct(this)">
+        <div class="mystery-overlay">? Bấm để mở</div>
+        <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?q=80&w=400&auto=format&fit=crop" alt="Sản phẩm">
+        <div class="product-info">
+          <p>Set Thìa Đũa Đáng Yêu</p>
+          <span class="price">45.000đ</span>
+          <button class="add-btn" onclick="addToCart(event)">Thêm vào giỏ</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
